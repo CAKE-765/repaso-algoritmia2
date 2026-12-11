@@ -1,2 +1,5 @@
 # repaso-algoritmia2
-repaso
+
+Nombre: Santiago Saldarriaga Saldarriaga 
+Celula: Susanoo
+Clan: Ubuntu
